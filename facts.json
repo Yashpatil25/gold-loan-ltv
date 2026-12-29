@@ -1,0 +1,10 @@
+{
+ "latest_date": "2026-12-28",
+ "latest": 124745.0,
+ "peak_date": "2026-01-29",
+ "peak": 175340.0,
+ "avg30_at_peak": 142867,
+ "dec1": 125271.0,
+ "sigma_daily": 0.01704,
+ "sigma_days": 250
+}
